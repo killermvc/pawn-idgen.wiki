@@ -1,0 +1,9 @@
+Idgen_ReleaseId
+Idgen_New
+Idgen_Delete
+IdGen_GetAssignedCount
+Idgen_GetCapacity
+Idgen_NewID
+Idgen_IsValidID
+Idgen_IsValidGenerator
+Idgen_GetReleasedCount
